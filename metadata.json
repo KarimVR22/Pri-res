@@ -1,0 +1,6 @@
+{
+  "name": "Prières",
+  "description": "Consultez les horaires des cinq prières quotidiennes, la prochaine prière en temps réel, le calendrier mensuel et la direction de la Qibla grâce à l'API AlAdhan.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
