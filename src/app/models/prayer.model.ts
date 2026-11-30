@@ -52,6 +52,12 @@ export interface PrayerScheduleData {
   meta: AlAdhanMeta;
 }
 
+export interface AlAdhanApiResponse {
+  code: number;
+  status: string;
+  data: PrayerScheduleData;
+}
+
 export interface LocationState {
   mode: 'city' | 'coords';
   query: string;
@@ -90,4 +96,12 @@ export interface NextPrayerSummary {
   currentMinutes: number;
   cityClock: string;
   cityGregorianDate: string;
+}
+
+export interface SolarMarkerPoint {
+  label: string;
+  time: string;
+  x: number;
+  y: number;
+  passed: boolean;
 }

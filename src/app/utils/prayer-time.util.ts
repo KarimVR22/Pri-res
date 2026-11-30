@@ -9,7 +9,7 @@ import {
   NextPrayerSummary,
   PrayerKey,
   PrayerRowItem,
-} from '../types/prayer';
+} from '../models/prayer.model';
 
 export function cleanTime(raw?: string): string {
   if (!raw) return '--:--';

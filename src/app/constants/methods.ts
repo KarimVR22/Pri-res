@@ -1,4 +1,4 @@
-import { CalculationMethodOption, PrayerKey } from '../types/prayer';
+import { CalculationMethodOption, PrayerKey } from '../models/prayer.model';
 
 export const FIVE_PRAYERS_ORDER: PrayerKey[] = [
   'Fajr',
